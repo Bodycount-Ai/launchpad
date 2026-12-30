@@ -1,0 +1,494 @@
+{
+  "provenance": "Recorded from two independent Base RPC endpoints (mainnet.base.org, base-rpc.publicnode.com), byte-identical; recorded 2026-12-15. See docs/TRADE-QUOTES.md for how to reproduce.",
+  "block": {
+    "number": 70850878,
+    "hash": "0x2539d99c95cbaadabe8998351fd7a27bba26ac228c3b3241cd669b7011bb963a",
+    "timestamp": 1797360551
+  },
+  "tokens": [
+    {
+      "symbol": "CLANK",
+      "token": "0xd08ff437a674571d7661a0d8ae9e324a6725cccc",
+      "poolId": "0xc01c38cec8b3744dcf15fd1519fe86bb2335d40310484d90aa491c59d3cbea2b",
+      "buyTaxRate": 1000000,
+      "rates": {
+        "quoteRate": "10000000000000000000000",
+        "burnRate": "0",
+        "protocolRate": "5000000000000000000000",
+        "creatorRate": "5000000000000000000000",
+        "dividendRate": "0",
+        "integratorRate": "0",
+        "surchargeRate": "0"
+      },
+      "sqrtPriceX96": "152229753363932067925889246993768",
+      "liquidity": "53839210704041420872876",
+      "tick": 151223,
+      "protocolFee": 0,
+      "lpFee": 0,
+      "quotes": [
+        {
+          "amountIn": "100000000000000",
+          "out": "365488385269607643597"
+        },
+        {
+          "amountIn": "1000000000000000",
+          "out": "3654767639026145620749"
+        },
+        {
+          "amountIn": "10000000000000000",
+          "out": "36536059086723492524978"
+        },
+        {
+          "amountIn": "100000000000000000",
+          "out": "364202909676796146963997"
+        },
+        {
+          "amountIn": "1000000000000000000",
+          "out": "3530172100106010098642562"
+        }
+      ]
+    },
+    {
+      "symbol": "COOKR",
+      "token": "0xabdc59e1305e4e6d37d189005eaa10a93f39cccc",
+      "poolId": "0xda951b819714192e257a91baf55eeeedd3a04862e024b3ee2050a7fcda14b695",
+      "buyTaxRate": 3000000,
+      "rates": {
+        "quoteRate": "30000000000000000000000",
+        "burnRate": "0",
+        "protocolRate": "5000000000000000000000",
+        "creatorRate": "20000000000000000000000",
+        "dividendRate": "0",
+        "integratorRate": "5000000000000000000000",
+        "surchargeRate": "0"
+      },
+      "sqrtPriceX96": "754658750927540298745842801236149",
+      "liquidity": "52248099924380726405205",
+      "tick": 183242,
+      "protocolFee": 0,
+      "lpFee": 0,
+      "quotes": [
+        {
+          "amountIn": "100000000000000",
+          "out": "8800474964576239501092"
+        },
+        {
+          "amountIn": "1000000000000000",
+          "out": "87990745904098022954590"
+        },
+        {
+          "amountIn": "10000000000000000",
+          "out": "878509532157767044765758"
+        },
+        {
+          "amountIn": "100000000000000000",
+          "out": "8647707434067083194924991"
+        },
+        {
+          "amountIn": "1000000000000000000",
+          "out": "74782091823991769737945476"
+        }
+      ]
+    },
+    {
+      "symbol": "PCAST",
+      "token": "0x7c65bc0b16f34b7f635299ccfbe5799bc59ccccc",
+      "poolId": "0xdad34c2d44302b77eb02ac791df571425e35a240fb6790d4bc4403a54768eeaf",
+      "buyTaxRate": 2500000,
+      "rates": {
+        "quoteRate": "25000000000000000000000",
+        "burnRate": "0",
+        "protocolRate": "5000000000000000000000",
+        "creatorRate": "20000000000000000000000",
+        "dividendRate": "0",
+        "integratorRate": "0",
+        "surchargeRate": "0"
+      },
+      "sqrtPriceX96": "1340201720450204987048400160059466",
+      "liquidity": "53839210704041420872876",
+      "tick": 194729,
+      "protocolFee": 0,
+      "lpFee": 0,
+      "quotes": [
+        {
+          "amountIn": "100000000000000",
+          "out": "27897962533745316263920"
+        },
+        {
+          "amountIn": "1000000000000000",
+          "out": "278902733808700572103331"
+        },
+        {
+          "amountIn": "10000000000000000",
+          "out": "2781361433010997995495610"
+        },
+        {
+          "amountIn": "100000000000000000",
+          "out": "27069581319013144119539452"
+        },
+        {
+          "amountIn": "1000000000000000000",
+          "out": "213565575943691991553706314"
+        }
+      ]
+    },
+    {
+      "symbol": "REVVY",
+      "token": "0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc",
+      "poolId": "0xeabeac2e1264cda3e8bdca532a415c69a6d7c67225aabf270ee17a9b9282a78e",
+      "buyTaxRate": 3000000,
+      "rates": {
+        "quoteRate": "30000000000000000000000",
+        "burnRate": "0",
+        "protocolRate": "5000000000000000000000",
+        "creatorRate": "25000000000000000000000",
+        "dividendRate": "0",
+        "integratorRate": "0",
+        "surchargeRate": "0"
+      },
+      "sqrtPriceX96": "353648077532307187882634285193908",
+      "liquidity": "44080258295838586000026",
+      "tick": 168082,
+      "protocolFee": 0,
+      "lpFee": 0,
+      "quotes": [
+        {
+          "amountIn": "100000000000000",
+          "out": "1932639733703107697619"
+        },
+        {
+          "amountIn": "1000000000000000",
+          "out": "19324689013674444909767"
+        },
+        {
+          "amountIn": "10000000000000000",
+          "out": "193076223759092169181136"
+        },
+        {
+          "amountIn": "100000000000000000",
+          "out": "1913859945194443940118206"
+        },
+        {
+          "amountIn": "1000000000000000000",
+          "out": "17598031350414625245616253"
+        }
+      ]
+    },
+    {
+      "symbol": "REACH",
+      "token": "0xd46dc6c02defaf7b728d8ed1cc512ffc149bcccc",
+      "poolId": "0x045248b0e4b2dfad0efd15c5b1652d031948a84d40da5e1c6ca4d565d0556c88",
+      "buyTaxRate": 2000000,
+      "rates": {
+        "quoteRate": "20000000000000000000000",
+        "burnRate": "0",
+        "protocolRate": "5000000000000000000000",
+        "creatorRate": "13500000000000000000000",
+        "dividendRate": "0",
+        "integratorRate": "1500000000000000000000",
+        "surchargeRate": "0"
+      },
+      "sqrtPriceX96": "1249157776594716911087734606119067",
+      "liquidity": "53839210704041420872876",
+      "tick": 193322,
+      "protocolFee": 0,
+      "lpFee": 0,
+      "quotes": [
+        {
+          "amountIn": "100000000000000",
+          "out": "24360659227052530640776"
+        },
+        {
+          "amountIn": "1000000000000000",
+          "out": "243543689173297700328700"
+        },
+        {
+          "amountIn": "10000000000000000",
+          "out": "2429164402832368048950180"
+        },
+        {
+          "amountIn": "100000000000000000",
+          "out": "23681719287980696872561623"
+        },
+        {
+          "amountIn": "1000000000000000000",
+          "out": "189289575863264427907475442"
+        }
+      ]
+    },
+    {
+      "symbol": "KELD",
+      "token": "0xc9ac8abb30a5b390433df02f285bb771fb2fcccc",
+      "poolId": "0x4698741c069992ea96a34df45c73ad6b9e46741cb3b8d72bbb88575837baac97",
+      "buyTaxRate": 1000000,
+      "rates": {
+        "quoteRate": "10000000000000000000000",
+        "burnRate": "0",
+        "protocolRate": "5000000000000000000000",
+        "creatorRate": "5000000000000000000000",
+        "dividendRate": "0",
+        "integratorRate": "0",
+        "surchargeRate": "0"
+      },
+      "sqrtPriceX96": "1283689403110396509031930462621013",
+      "liquidity": "52773175673615602515063",
+      "tick": 193868,
+      "protocolFee": 0,
+      "lpFee": 0,
+      "quotes": [
+        {
+          "amountIn": "100000000000000",
+          "out": "25988591284385597590914"
+        },
+        {
+          "amountIn": "1000000000000000",
+          "out": "259814841324028260535095"
+        },
+        {
+          "amountIn": "10000000000000000",
+          "out": "2591062582627113690499849"
+        },
+        {
+          "amountIn": "100000000000000000",
+          "out": "25222735817026954235321613"
+        },
+        {
+          "amountIn": "1000000000000000000",
+          "out": "199312692623256107899365954"
+        }
+      ]
+    }
+  ],
+  "launchWindow": {
+    "symbol": "COOKR",
+    "token": "0xabdc59e1305e4e6d37d189005eaa10a93f39cccc",
+    "poolId": "0xda951b819714192e257a91baf55eeeedd3a04862e024b3ee2050a7fcda14b695",
+    "launchTime": 1797261252,
+    "windowSeconds": 20,
+    "startTotalFeeRate": 99000000,
+    "points": [
+      {
+        "block": 70354389,
+        "timestamp": 1797261253,
+        "secondsAfterLaunch": 1,
+        "buyTaxRate": 3000000,
+        "rates": {
+          "quoteRate": "942000000000000000000000",
+          "burnRate": "0",
+          "protocolRate": "5000000000000000000000",
+          "creatorRate": "20000000000000000000000",
+          "dividendRate": "0",
+          "integratorRate": "5000000000000000000000",
+          "surchargeRate": "912000000000000000000000"
+        },
+        "sqrtPriceX96": "1502777786294162603595981507385116",
+        "liquidity": "52248099924380726405205",
+        "tick": 197019,
+        "protocolFee": 0,
+        "lpFee": 0,
+        "quotes": [
+          {
+            "amountIn": "10000000000000000",
+            "out": "208625276334545063933052"
+          },
+          {
+            "amountIn": "1000000000000000000",
+            "out": "20436610315474659857183474"
+          }
+        ]
+      },
+      {
+        "block": 70354409,
+        "timestamp": 1797261257,
+        "secondsAfterLaunch": 5,
+        "buyTaxRate": 3000000,
+        "rates": {
+          "quoteRate": "750000000000000000000000",
+          "burnRate": "0",
+          "protocolRate": "5000000000000000000000",
+          "creatorRate": "20000000000000000000000",
+          "dividendRate": "0",
+          "integratorRate": "5000000000000000000000",
+          "surchargeRate": "720000000000000000000000"
+        },
+        "sqrtPriceX96": "1502777786294162603595981507385116",
+        "liquidity": "52248099924380726405205",
+        "tick": 197019,
+        "protocolFee": 0,
+        "lpFee": 0,
+        "quotes": [
+          {
+            "amountIn": "10000000000000000",
+            "out": "898620655073176599790675"
+          },
+          {
+            "amountIn": "1000000000000000000",
+            "out": "82459744858216743774237372"
+          }
+        ]
+      },
+      {
+        "block": 70354434,
+        "timestamp": 1797261262,
+        "secondsAfterLaunch": 10,
+        "buyTaxRate": 3000000,
+        "rates": {
+          "quoteRate": "510000000000000000000000",
+          "burnRate": "0",
+          "protocolRate": "5000000000000000000000",
+          "creatorRate": "20000000000000000000000",
+          "dividendRate": "0",
+          "integratorRate": "5000000000000000000000",
+          "surchargeRate": "480000000000000000000000"
+        },
+        "sqrtPriceX96": "1502777786294162603595981507385116",
+        "liquidity": "52248099924380726405205",
+        "tick": 197019,
+        "protocolFee": 0,
+        "lpFee": 0,
+        "quotes": [
+          {
+            "amountIn": "10000000000000000",
+            "out": "1759764632921722128008133"
+          },
+          {
+            "amountIn": "1000000000000000000",
+            "out": "149666064320461056852115939"
+          }
+        ]
+      },
+      {
+        "block": 70354474,
+        "timestamp": 1797261270,
+        "secondsAfterLaunch": 18,
+        "buyTaxRate": 3000000,
+        "rates": {
+          "quoteRate": "126000000000000000000000",
+          "burnRate": "0",
+          "protocolRate": "5000000000000000000000",
+          "creatorRate": "20000000000000000000000",
+          "dividendRate": "0",
+          "integratorRate": "5000000000000000000000",
+          "surchargeRate": "96000000000000000000000"
+        },
+        "sqrtPriceX96": "1322720550168241605955706939442572",
+        "liquidity": "52248099924380726405205",
+        "tick": 194467,
+        "protocolFee": 0,
+        "lpFee": 0,
+        "quotes": [
+          {
+            "amountIn": "10000000000000000",
+            "out": "2429278401086827641762494"
+          },
+          {
+            "amountIn": "1000000000000000000",
+            "out": "190425508670019684365028805"
+          }
+        ]
+      },
+      {
+        "block": 70354504,
+        "timestamp": 1797261276,
+        "secondsAfterLaunch": 24,
+        "buyTaxRate": 3000000,
+        "rates": {
+          "quoteRate": "30000000000000000000000",
+          "burnRate": "0",
+          "protocolRate": "5000000000000000000000",
+          "creatorRate": "20000000000000000000000",
+          "dividendRate": "0",
+          "integratorRate": "5000000000000000000000",
+          "surchargeRate": "0"
+        },
+        "sqrtPriceX96": "990886624191207103619820511876109",
+        "liquidity": "52248099924380726405205",
+        "tick": 188689,
+        "protocolFee": 0,
+        "lpFee": 0,
+        "quotes": [
+          {
+            "amountIn": "10000000000000000",
+            "out": "1513746926620140297590705"
+          },
+          {
+            "amountIn": "1000000000000000000",
+            "out": "123135257367132008477423212"
+          }
+        ]
+      }
+    ]
+  },
+  "burnSimulation": {
+    "symbol": "CLANK",
+    "token": "0xd08ff437a674571d7661a0d8ae9e324a6725cccc",
+    "poolId": "0xc01c38cec8b3744dcf15fd1519fe86bb2335d40310484d90aa491c59d3cbea2b",
+    "note": "SIMULATION, not a live token: the hook's per-pool taxConfiguration storage word was replaced through an eth_call state override so the real hook, PoolManager and Quoter ran with a burn share. Both RPCs accepted the override and agreed.",
+    "cases": [
+      {
+        "name": "5% tax, 40% creator / 60% burn",
+        "buyTaxRate": 5000000,
+        "rates": {
+          "quoteRate": "23000000000000000000000",
+          "burnRate": "27000000000000000000000",
+          "protocolRate": "5000000000000000000000",
+          "creatorRate": "18000000000000000000000",
+          "dividendRate": "0",
+          "integratorRate": "0",
+          "surchargeRate": "0"
+        },
+        "sqrtPriceX96": "152229753363932067925889246993768",
+        "liquidity": "53839210704041420872876",
+        "tick": 151223,
+        "protocolFee": 0,
+        "lpFee": 0,
+        "quotes": [
+          {
+            "amountIn": "100000000000000",
+            "out": "350721194055373790689"
+          },
+          {
+            "amountIn": "10000000000000000",
+            "out": "35060017280226983278970"
+          },
+          {
+            "amountIn": "1000000000000000000",
+            "out": "3389057557165201009080328"
+          }
+        ]
+      },
+      {
+        "name": "8% tax, 100% burn",
+        "buyTaxRate": 8000000,
+        "rates": {
+          "quoteRate": "8000000000000000000000",
+          "burnRate": "72000000000000000000000",
+          "protocolRate": "8000000000000000000000",
+          "creatorRate": "0",
+          "dividendRate": "0",
+          "integratorRate": "0",
+          "surchargeRate": "0"
+        },
+        "sqrtPriceX96": "152229753363932067925889246993768",
+        "liquidity": "53839210704041420872876",
+        "tick": 151223,
+        "protocolFee": 0,
+        "lpFee": 0,
+        "quotes": [
+          {
+            "amountIn": "100000000000000",
+            "out": "339645769745494532133"
+          },
+          {
+            "amountIn": "10000000000000000",
+            "out": "33952677148069237786972"
+          },
+          {
+            "amountIn": "1000000000000000000",
+            "out": "3280337824932441809357850"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "available": true,
+  "period": "week",
+  "sort": "profit",
+  "traders": [
+    {
+      "address": "0x81f0f44eaa5872066ae71348fa946ac45dd478cb",
+      "boughtUsd": 198.61,
+      "soldUsd": 100.7,
+      "volumeUsd": 299.31,
+      "realizedProfitUsd": 21.024,
+      "realizedProfitPercent": 26.38604939658104,
+      "buys": 2,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0xd51a0d4a15ac6818b944228ecc0f3f71b92360c0",
+      "boughtUsd": 53.762,
+      "soldUsd": 58.278,
+      "volumeUsd": 112.04,
+      "realizedProfitUsd": 4.772,
+      "realizedProfitPercent": 8.918161724616503,
+      "buys": 1,
+      "sells": 2,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x18eef0ef91a00f0273ec813555b4e4f4cba20949",
+      "boughtUsd": 87.364,
+      "soldUsd": 91.892,
+      "volumeUsd": 179.256,
+      "realizedProfitUsd": 4.527,
+      "realizedProfitPercent": 5.182117081593646,
+      "buys": 2,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x52d71abfcc8ec7739a855e88fc1c044a259753de",
+      "boughtUsd": 15.183,
+      "soldUsd": 19.534,
+      "volumeUsd": 34.717,
+      "realizedProfitUsd": 4.351,
+      "realizedProfitPercent": 28.659819160762797,
+      "buys": 1,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x8f23d8dc22c9b5485729fcafc971587695ec8117",
+      "boughtUsd": 26.302,
+      "soldUsd": 26.079,
+      "volumeUsd": 52.381,
+      "realizedProfitUsd": 0.0405925,
+      "realizedProfitPercent": 0.1558937465480687,
+      "buys": 1,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    }
+  ]
+}

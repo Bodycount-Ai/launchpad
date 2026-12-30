@@ -1,0 +1,105 @@
+name: Fork launch test (local fork only)
+
+# The one-click launch and a fee claim, end to end, on a LOCAL fork of Base. Nothing is sent to
+# Base: anvil listens on 127.0.0.1 only, uses chain id 31337 (a transaction signed for it is not
+# valid on Base), and every account is a throwaway address that anvil impersonates. Clanker's live
+# launch API is called once to build the launch transaction; the test gives it no image, so
+# nothing is pinned to IPFS.
+on:
+  workflow_dispatch:
+  push:
+    branches: [launch-fork-test]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fork-launch
+  cancel-in-progress: false
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+  # Foundry's own release tarball, pinned by version, SHA-256 and the commit anvil reports.
+  FOUNDRY_VERSION: v1.10.1
+  FOUNDRY_SHA256: 577ba5548f74748c7e75bd324a98084b8812b1a34001b5c9527c832975ad06bc
+  FOUNDRY_COMMIT: 7c15a1dd0ca75f2b4d6d7961ac55aacbe5cf6378
+  FORK_CHAIN_ID: "31337"
+
+jobs:
+  fork-launch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      - name: Install Foundry (anvil only) on this runner
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/foundry.tar.gz" \
+            "https://github.com/foundry-rs/foundry/releases/download/${FOUNDRY_VERSION}/foundry_${FOUNDRY_VERSION}_linux_amd64.tar.gz"
+          echo "${FOUNDRY_SHA256}  $RUNNER_TEMP/foundry.tar.gz" | sha256sum -c -
+          mkdir "$RUNNER_TEMP/foundry"
+          tar -xzf "$RUNNER_TEMP/foundry.tar.gz" -C "$RUNNER_TEMP/foundry" anvil
+          "$RUNNER_TEMP/foundry/anvil" --version | grep -q "$FOUNDRY_COMMIT"
+
+      # Public Base endpoints only (no secret). The fork copies Base's state at its start block.
+      - name: Start the local Base fork (anvil, chain id 31337, 127.0.0.1 only)
+        run: |
+          rpc() { curl -s -m 5 -H 'content-type: application/json' --data "$1" http://127.0.0.1:8545; }
+          for url in https://mainnet.base.org https://base-rpc.publicnode.com; do
+            nohup "$RUNNER_TEMP/foundry/anvil" --fork-url "$url" --chain-id "$FORK_CHAIN_ID" \
+              --block-time 1 --host 127.0.0.1 --port 8545 --retries 10 > "$RUNNER_TEMP/anvil.log" 2>&1 &
+            echo $! > "$RUNNER_TEMP/anvil.pid"
+            for i in $(seq 1 45); do
+              if rpc '{"jsonrpc":"2.0","id":1,"method":"eth_chainId","params":[]}' | grep -q '"result":"0x7a69"'; then
+                echo "Fork of $url is up."; break 2
+              fi
+              sleep 2
+            done
+            kill "$(cat "$RUNNER_TEMP/anvil.pid")" 2>/dev/null || true
+            sleep 2
+          done
+          rpc '{"jsonrpc":"2.0","id":1,"method":"eth_chainId","params":[]}' | grep -q '"result":"0x7a69"' || { tail -n 40 "$RUNNER_TEMP/anvil.log"; exit 1; }
+          echo "Fork head: $(rpc '{"jsonrpc":"2.0","id":1,"method":"eth_blockNumber","params":[]}')"
+          code=$(rpc '{"jsonrpc":"2.0","id":1,"method":"eth_getCode","params":["0x572e88D3cD7f23E4241EB6ceDD96667271bF09A0","latest"]}')
+          case "$code" in *'"result":"0x"}'*|*'"error"'*) echo "The Clanker v5 factory has no code on the fork"; exit 1 ;; esac
+
+      - name: Start Bodycount in fork mode (next dev on 127.0.0.1:3000)
+        env:
+          BODYCOUNT_FORK_RPC_URL: http://127.0.0.1:8545
+          BODYCOUNT_FORK_CHAIN_ID: ${{ env.FORK_CHAIN_ID }}
+          TRUSTED_PROXY_HEADER: x-real-ip
+        run: |
+          nohup ./node_modules/.bin/next dev -H 127.0.0.1 -p 3000 > "$RUNNER_TEMP/next-dev.log" 2>&1 &
+          echo $! > "$RUNNER_TEMP/next-dev.pid"
+          for i in $(seq 1 90); do
+            if curl -sf -m 10 http://127.0.0.1:3000/api/health > /dev/null; then break; fi
+            sleep 2
+          done
+          curl -sf -m 10 http://127.0.0.1:3000/api/health > /dev/null || { tail -n 80 "$RUNNER_TEMP/next-dev.log"; exit 1; }
+          # Compile the pages once so the test's clock is spent on the launch, not the compiler.
+          for p in /launch /creator; do curl -s -m 120 -o /dev/null -w "$p %{http_code}\n" "http://127.0.0.1:3000$p"; done
+
+      - name: Run the launch and claim test
+        run: npx playwright test --config playwright.fork.config.ts
+
+      - name: Show the results
+        if: ${{ always() }}
+        run: |
+          cat test-results/fork-launch.json 2>/dev/null || echo "no results file"
+          echo "--- app log ---"; tail -n 150 "$RUNNER_TEMP/next-dev.log" 2>/dev/null || true
+          echo "--- anvil log ---"; tail -n 60 "$RUNNER_TEMP/anvil.log" 2>/dev/null || true
+
+      - name: Stop anvil and the app
+        if: ${{ always() }}
+        run: |
+          for f in next-dev anvil; do
+            if [ -f "$RUNNER_TEMP/$f.pid" ]; then kill "$(cat "$RUNNER_TEMP/$f.pid")" 2>/dev/null || true; fi
+          done

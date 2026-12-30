@@ -1,0 +1,19 @@
+{
+  "available": true,
+  "period": "day",
+  "sort": "profit",
+  "traders": [
+    {
+      "address": "0x18eef0ef91a00f0273ec813555b4e4f4cba20949",
+      "boughtUsd": 0,
+      "soldUsd": 91.892,
+      "volumeUsd": 91.892,
+      "realizedProfitUsd": 4.527,
+      "realizedProfitPercent": 5.182117081593646,
+      "buys": 0,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    }
+  ]
+}

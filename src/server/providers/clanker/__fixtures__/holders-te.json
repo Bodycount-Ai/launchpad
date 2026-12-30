@@ -1,0 +1,307 @@
+{
+  "status": "enabled",
+  "count": 165,
+  "top10Percent": 38.05693612057597,
+  "holders": [
+    {
+      "address": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+      "amount": 234952854.89396283,
+      "percent": 23.495285489396284,
+      "label": "Pool"
+    },
+    {
+      "address": "0x873c7644f87bb85cf27d5c77af2f504bcba84850",
+      "amount": 56411489.017671674,
+      "percent": 5.641148901767167,
+      "label": null
+    },
+    {
+      "address": "0xbafda6e3cf5e24895189866a2e704c427ac42151",
+      "amount": 43962195.250373356,
+      "percent": 4.396219525037337,
+      "label": null
+    },
+    {
+      "address": "0xa9761f0e8f8ff9026dd16639a787b0c9b2ddf68b",
+      "amount": 41792720.21215988,
+      "percent": 4.179272021215988,
+      "label": null
+    },
+    {
+      "address": "0xf9cb0fc89b210061c552083a6dbf0ac2d7ca01d3",
+      "amount": 41180213.23590385,
+      "percent": 4.118021323590384,
+      "label": null
+    },
+    {
+      "address": "0xb5878fdf6c4e026908650501d063b6b7fca39dee",
+      "amount": 38138003.96334937,
+      "percent": 3.813800396334937,
+      "label": null
+    },
+    {
+      "address": "0x5d802e2fe48392c104ce0401c7eca8a4456f1f16",
+      "amount": 34549137.40888289,
+      "percent": 3.4549137408882893,
+      "label": null
+    },
+    {
+      "address": "0x8b4f7664d44d8551f4bb4b1ac5649a2af4782ee3",
+      "amount": 34021487.042171,
+      "percent": 3.4021487042170997,
+      "label": null
+    },
+    {
+      "address": "0x23b42feb2eac29e38a9e4e4ff13fa08ec516bc3c",
+      "amount": 30827104.629252896,
+      "percent": 3.0827104629252897,
+      "label": null
+    },
+    {
+      "address": "0xa1417dcd5463f1df95345f02418aad58b3bd11d3",
+      "amount": 30078138.95119065,
+      "percent": 3.0078138951190647,
+      "label": null
+    },
+    {
+      "address": "0xba517062c867fe9ed5ebc881b619db1165bc6e6a",
+      "amount": 29608871.494804118,
+      "percent": 2.960887149480412,
+      "label": null
+    },
+    {
+      "address": "0x23140615ee7f153d82d26b4f9d60e7ca67df259f",
+      "amount": 27795562.029649995,
+      "percent": 2.779556202965,
+      "label": null
+    },
+    {
+      "address": "0x65e1883515b3cd5151f0b6d7f65b40c63a6706c7",
+      "amount": 25623454.09066445,
+      "percent": 2.5623454090664453,
+      "label": null
+    },
+    {
+      "address": "0x018094833eacaa253df7881de7e317de34173296",
+      "amount": 23979675.82801709,
+      "percent": 2.3979675828017086,
+      "label": null
+    },
+    {
+      "address": "0x78e88250adacec452560dd41d30a7289634c7e33",
+      "amount": 23806027.956661567,
+      "percent": 2.380602795666157,
+      "label": null
+    },
+    {
+      "address": "0xbe5bab1cb0ab8c7352da440a160d0de26ccd83fc",
+      "amount": 22610190.066995725,
+      "percent": 2.2610190066995726,
+      "label": null
+    },
+    {
+      "address": "0x92876b6fca27708d18f58402c5593c5236f4428d",
+      "amount": 20567021.649959005,
+      "percent": 2.0567021649959005,
+      "label": null
+    },
+    {
+      "address": "0x8184aa2a9130df0e4f828c86639b0dee25cc5ba6",
+      "amount": 20223729.168785226,
+      "percent": 2.0223729168785223,
+      "label": null
+    },
+    {
+      "address": "0x0ef6822b3d3a317cc31e1ca4aabf62a3a715f63b",
+      "amount": 18802584.24941233,
+      "percent": 1.880258424941233,
+      "label": null
+    },
+    {
+      "address": "0x9ba58eea1ea9abdea25ba83603d54f6d9a01e506",
+      "amount": 17435741.186038174,
+      "percent": 1.7435741186038176,
+      "label": null
+    },
+    {
+      "address": "0x1999f1546e7b70465b595307c569d1f744fe2ea9",
+      "amount": 15220972.092125256,
+      "percent": 1.5220972092125256,
+      "label": null
+    },
+    {
+      "address": "0x9ff8f9c557f6bdb10701e32034a6b64adb7b4446",
+      "amount": 12822385.969351131,
+      "percent": 1.282238596935113,
+      "label": null
+    },
+    {
+      "address": "0x73834beec80ad5e09467da92b1c34d7709c73159",
+      "amount": 12451240.59873404,
+      "percent": 1.245124059873404,
+      "label": null
+    },
+    {
+      "address": "0x6af9ffb8e5aedcbd01ae583dc40c6f49e6879e5e",
+      "amount": 11297543.071367154,
+      "percent": 1.1297543071367153,
+      "label": null
+    },
+    {
+      "address": "0xe7e82e9c30b6d0c11c34be84be99132f373f0653",
+      "amount": 10535604.310553728,
+      "percent": 1.053560431055373,
+      "label": null
+    },
+    {
+      "address": "0x16f8fcafbf62b80b10048500dbedcd8960090d23",
+      "amount": 10178370.60609307,
+      "percent": 1.0178370606093068,
+      "label": null
+    },
+    {
+      "address": "0x4d1ca2988bdc2df31ae4d664ddb81712c2b7e7e9",
+      "amount": 10129816.824507121,
+      "percent": 1.012981682450712,
+      "label": null
+    },
+    {
+      "address": "0x9bde3737f42d2924af57b0425bd394c95da7f1e9",
+      "amount": 8110000,
+      "percent": 0.811,
+      "label": null
+    },
+    {
+      "address": "0x088c3e84e48973e739e11a300558c4983a5ff2a3",
+      "amount": 7540978.262929819,
+      "percent": 0.7540978262929818,
+      "label": null
+    },
+    {
+      "address": "0x20dcdfa49f9aa1822021509acf8aabaf323a16e2",
+      "amount": 7212757.1805499615,
+      "percent": 0.7212757180549961,
+      "label": null
+    },
+    {
+      "address": "0xccde7b516489ac7af99ac29827d661d521c04371",
+      "amount": 6737453.099412343,
+      "percent": 0.6737453099412343,
+      "label": null
+    },
+    {
+      "address": "0x0faeb60e1b406c2f84454f169a2512a5792e1aa8",
+      "amount": 6341103.667006597,
+      "percent": 0.6341103667006596,
+      "label": null
+    },
+    {
+      "address": "0x17a55646de30bcd80fea9bde1e6953ddea255ded",
+      "amount": 5214132.226568752,
+      "percent": 0.5214132226568752,
+      "label": null
+    },
+    {
+      "address": "0xa8afed37bb577bf94a2a349f77a56f3b179d2da3",
+      "amount": 5183730.1872702325,
+      "percent": 0.5183730187270233,
+      "label": null
+    },
+    {
+      "address": "0x09e2b75ccf0239b34563e0e49dae2676cdc22cf4",
+      "amount": 5000000,
+      "percent": 0.5,
+      "label": null
+    },
+    {
+      "address": "0x542c83063709a088155f8f25512a905ec590ca86",
+      "amount": 4242793.724624503,
+      "percent": 0.42427937246245034,
+      "label": null
+    },
+    {
+      "address": "0x37a08bc35a699dcae713a58f043796a22c17314b",
+      "amount": 4169091.6968878875,
+      "percent": 0.41690916968878877,
+      "label": "Creator"
+    },
+    {
+      "address": "0x60ccdfad43f9200ce1649c9d7700e127577b80e7",
+      "amount": 3546659.4472367787,
+      "percent": 0.35466594472367785,
+      "label": null
+    },
+    {
+      "address": "0x5571f92dc096a016a3b6f533f5f8040aecbfda48",
+      "amount": 3501707.887630886,
+      "percent": 0.3501707887630886,
+      "label": null
+    },
+    {
+      "address": "0xc4bdfb973732d73661e24349d405a954a4937392",
+      "amount": 2841428.215308884,
+      "percent": 0.2841428215308884,
+      "label": null
+    },
+    {
+      "address": "0x8d23e53b16ff104727ae1580308e190581d8ad29",
+      "amount": 2275875,
+      "percent": 0.2275875,
+      "label": null
+    },
+    {
+      "address": "0x9c26fd9560afc96e8a3ead468a6df145407ac0d8",
+      "amount": 2237402.1966760047,
+      "percent": 0.2237402196676005,
+      "label": null
+    },
+    {
+      "address": "0x0c9b7bab475f672b22d830a1bd582624b7038034",
+      "amount": 2145445.1397753577,
+      "percent": 0.21454451397753577,
+      "label": null
+    },
+    {
+      "address": "0x991bc00cd4b65e82cc487f65cc839bdfa8fb57f3",
+      "amount": 2041801.7660516528,
+      "percent": 0.2041801766051653,
+      "label": null
+    },
+    {
+      "address": "0x9ecf77c40f013c1b28e33a0bb7df6a5af5ec7029",
+      "amount": 1869696.96116037,
+      "percent": 0.186969696116037,
+      "label": null
+    },
+    {
+      "address": "0x796c88c14aa6f907d5287bc14f3161138548cd80",
+      "amount": 1621703.1105159796,
+      "percent": 0.16217031105159796,
+      "label": null
+    },
+    {
+      "address": "0xe70d510c248cf7e001a27765b0f2895b679f1855",
+      "amount": 1552717.6093835803,
+      "percent": 0.155271760938358,
+      "label": null
+    },
+    {
+      "address": "0x93baaf222796e5d3e45ba2a18c5fa330b7bbd595",
+      "amount": 1404313.343637623,
+      "percent": 0.14043133436376232,
+      "label": null
+    },
+    {
+      "address": "0xb8167741295c2b6c99bd07e8849e7a5ab4f5475b",
+      "amount": 1357754.525180847,
+      "percent": 0.1357754525180847,
+      "label": null
+    },
+    {
+      "address": "0x8b03a82ecc0529f6ea1eb67493df2b1cd30f5007",
+      "amount": 1324350.9810461788,
+      "percent": 0.1324350981046179,
+      "label": null
+    }
+  ]
+}

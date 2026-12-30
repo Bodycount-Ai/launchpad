@@ -1,0 +1,19 @@
+{
+  "market": {
+    "marketCap": 75687.6981454,
+    "priceChangePercent1h": 0,
+    "priceChangePercent4h": 0,
+    "priceChangePercent12h": 3.05228482151798,
+    "priceChangePercent24h": -6.40551243738991,
+    "priceUsd": 0.0000756876981454,
+    "volume24h": 1145,
+    "liquidityUsd": 31537.4859854687,
+    "buys24h": 5,
+    "sells24h": 6,
+    "buyers24h": 4,
+    "sellers24h": 5,
+    "marketDataUpdatedAt": "2026-12-15T13:15:42.290Z"
+  },
+  "holders": 165,
+  "allPoolsVolume24h": null
+}

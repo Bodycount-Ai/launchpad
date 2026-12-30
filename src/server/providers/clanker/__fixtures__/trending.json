@@ -1,0 +1,279 @@
+{
+  "trending": [
+    {
+      "id": "base_0x22d0b6e5b2bfa4a1bb4567114a448fe3cbfb7ba1baa79c8d974464de7e4854b3",
+      "type": "pool",
+      "attributes": {
+        "address": "0x22d0b6e5b2bfa4a1bb4567114a448fe3cbfb7ba1baa79c8d974464de7e4854b3",
+        "name": "BUNKER / WETH",
+        "pool_name": "BUNKER / WETH",
+        "pool_created_at": "2026-02-01T05:18:53.000Z",
+        "base_token_price_usd": "0.0000015859660717",
+        "market_cap_usd": "158596.60717",
+        "fdv_usd": "158596.60717",
+        "reserve_in_usd": "183543.470509787",
+        "h24_volume_usd": "2998640",
+        "h24_tx_count": 71512,
+        "volume_usd": {
+          "h24": "2998640"
+        },
+        "price_change_percentage": {
+          "h1": "-22.0005119607393",
+          "h6": null,
+          "h24": "474.560723844164"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 11568,
+            "sells": 59944,
+            "buyers": 2337,
+            "sellers": 2973
+          }
+        }
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "base_0xCe16Ef461d88256D2D80DFD31F0D9E7a9fD59213",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "base_0x4200000000000000000000000000000000000006",
+            "type": "token"
+          }
+        }
+      }
+    },
+    {
+      "id": "base_0xeFF7f8Fe083d7a446717B992bf84391253e54789",
+      "type": "pool",
+      "attributes": {
+        "address": "0xeFF7f8Fe083d7a446717B992bf84391253e54789",
+        "name": "noice / WETH",
+        "pool_name": "noice / WETH",
+        "pool_created_at": "2025-05-21T17:47:59.000Z",
+        "base_token_price_usd": "0.00000534448254017",
+        "market_cap_usd": "534448.254017",
+        "fdv_usd": "534448.254017",
+        "reserve_in_usd": "120889.25481158",
+        "h24_volume_usd": "143285",
+        "h24_tx_count": 1749,
+        "volume_usd": {
+          "h24": "143285"
+        },
+        "price_change_percentage": {
+          "h1": "-4.13028751954159",
+          "h6": null,
+          "h24": "-2.6118801164649"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 842,
+            "sells": 907,
+            "buyers": 236,
+            "sellers": 264
+          }
+        }
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "base_0x9Cb41FD9dC6891BAe8187029461bfAADF6CC0C69",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "base_0x4200000000000000000000000000000000000006",
+            "type": "token"
+          }
+        }
+      }
+    }
+  ],
+  "tokens": {
+    "0x22d0b6e5b2bfa4a1bb4567114a448fe3cbfb7ba1baa79c8d974464de7e4854b3": {
+      "id": 714521,
+      "created_at": "2026-02-01T05:18:53.000Z",
+      "last_indexed": "2026-12-15T05:54:12.592Z",
+      "admin": "0xFC426DFeAe55Dae2f936a592450C9ECEa87A5736",
+      "tx_hash": "0x6b56fab28dc7fc4c2862da88d619ea39d22b8f6dfabfb083123024670bcd36b7",
+      "contract_address": "0xCe16Ef461d88256D2D80DFD31F0D9E7a9fD59213",
+      "name": "MOLT BUNKER",
+      "symbol": "BUNKER",
+      "description": "Autonomous infrastructure for AI agents. Self-replicating runtime that lets AI b",
+      "socialLinks": [
+        {
+          "name": "website",
+          "link": "https://moltbunker.com"
+        }
+      ],
+      "supply": "100000000000000000000000000000",
+      "img_url": "https://moltbunker.com/moltbot_head.png",
+      "pool_address": "0x22d0b6e5b2bfa4a1bb4567114a448fe3cbfb7ba1baa79c8d974464de7e4854b3",
+      "type": "clanker_v4",
+      "pair": "WETH",
+      "chain_id": 8453,
+      "metadata": {
+        "description": "Autonomous infrastructure for AI agents. Self-replicating runtime that lets AI b",
+        "socialMediaUrls": [
+          {
+            "url": "https://moltbunker.com",
+            "platform": "website"
+          }
+        ]
+      },
+      "deployed_at": "2026-02-01T05:18:53.000Z",
+      "msg_sender": "0xFC426DFeAe55Dae2f936a592450C9ECEa87A5736",
+      "factory_address": "0xE85A59c628F7d27878ACeB4bf3b35733630083a9",
+      "locker_address": "0x63D2DfEA64b3433F4071A98665bcD7Ca14d93496",
+      "position_id": "0",
+      "warnings": [],
+      "pool_config": {
+        "pairedToken": "0x4200000000000000000000000000000000000006",
+        "tickIfToken0IsNewToken": -230400
+      },
+      "starting_market_cap": 9.870869513221747,
+      "pair_group": "standard",
+      "pair_asset": {
+        "symbol": "WETH",
+        "icon": "/icons/tax-quotes/crypto/eth.png"
+      },
+      "tags": {
+        "champagne": false,
+        "verified": true,
+        "knownInterfaceDeployer": false
+      },
+      "priceUsd": 1.5859660717e-6,
+      "extensions": {
+        "fees": {
+          "type": "static",
+          "clankerFee": 10000,
+          "pairedFee": 10000,
+          "hook_address": "0xDd5EeaFf7BD481AD55Db083062b13a3cdf0A68CC",
+          "recipients": [
+            {
+              "bps": 8000,
+              "admin": "0x16C3019F72F800B011b508baCF10Db28EBF91FdF",
+              "recipient": "0x16C3019F72F800B011b508baCF10Db28EBF91FdF"
+            }
+          ]
+        },
+        "sniperTax": {
+          "startingFee": 800132,
+          "endingFee": 50008,
+          "secondsToDecay": "15"
+        },
+        "poolExtension": {
+          "poolId": "0x22d0b6e5b2bfa4a1bb4567114a448fe3cbfb7ba1baa79c8d974464de7e4854b3",
+          "extension": "0x0000000000000000000000000000000000000000"
+        },
+        "positions": [
+          {
+            "tickLower": -230400,
+            "tickUpper": -120000,
+            "positionBps": 10000
+          }
+        ]
+      },
+      "related": {
+        "market": {
+          "marketCap": 158596.60717,
+          "priceChangePercent1h": -22.0005119607393,
+          "priceChangePercent4h": 6.9321106992511,
+          "priceChangePercent12h": 5.2218850612652,
+          "priceChangePercent24h": 474.560723844164,
+          "priceUsd": 1.5859660717e-6,
+          "volume24h": 2998640,
+          "liquidityUsd": 183543.470509787,
+          "buys24h": 11568,
+          "sells24h": 59944,
+          "buyers24h": 2337,
+          "sellers24h": 2973,
+          "holders": 2442,
+          "marketDataUpdatedAt": "2026-12-15T09:06:28.455Z"
+        }
+      }
+    },
+    "0xeff7f8fe083d7a446717b992bf84391253e54789": {
+      "id": 284053,
+      "created_at": "2025-05-21T17:47:59.000Z",
+      "last_indexed": "2026-12-14T22:47:52.511Z",
+      "admin": "0xa32AD653Ddb29AaFAf67cA906F7bCEe145444746",
+      "tx_hash": "0x009332549dbca862ea6d309bafcfa689f021a29001fccc6e9a93692944f3a07e",
+      "contract_address": "0x9Cb41FD9dC6891BAe8187029461bfAADF6CC0C69",
+      "name": "noice",
+      "symbol": "noice",
+      "description": "Clanker Token",
+      "socialLinks": [],
+      "supply": "100000000000000000000000000000",
+      "img_url": "https://clankerworld.mypinata.cloud/ipfs/bafkreia2itgc2ytbiskt7yeujod2t3nok6vszfovqmqoqt3mntmzjjz2ry",
+      "pool_address": "0xeFF7f8Fe083d7a446717B992bf84391253e54789",
+      "type": "clanker_v3_1",
+      "pair": "WETH",
+      "chain_id": 8453,
+      "metadata": {
+        "auditUrls": [],
+        "description": "Clanker Token",
+        "socialMediaUrls": []
+      },
+      "deployed_at": "2025-05-21T17:47:59.000Z",
+      "msg_sender": "0xa32AD653Ddb29AaFAf67cA906F7bCEe145444746",
+      "factory_address": "0x2A787b2362021cC3eEa3C24C4748a6cD5B687382",
+      "locker_address": "0x33e2Eda238edcF470309b8c6D228986A1204c8f9",
+      "position_id": "3073441",
+      "warnings": [],
+      "pool_config": {
+        "pairedToken": "0x4200000000000000000000000000000000000006",
+        "tickIfToken0IsNewToken": -230400
+      },
+      "starting_market_cap": 9.870869513221747,
+      "pair_group": "standard",
+      "pair_asset": {
+        "symbol": "WETH",
+        "icon": "/icons/tax-quotes/crypto/eth.png"
+      },
+      "tags": {
+        "champagne": false,
+        "verified": true,
+        "knownInterfaceDeployer": false
+      },
+      "priceUsd": 5.34448254017e-6,
+      "extensions": {
+        "devBuy": {
+          "amount": "",
+          "amountEth": "1000000000000000000",
+          "recipient": "0xa32AD653Ddb29AaFAf67cA906F7bCEe145444746"
+        },
+        "vault": {
+          "amount": "30000000000000000000000000000",
+          "lockup": {
+            "startedAt": 1747849679,
+            "lockDuration": 2592000,
+            "vestDuration": 0
+          }
+        }
+      },
+      "related": {
+        "market": {
+          "marketCap": 534448.254017,
+          "priceChangePercent1h": -4.13028751954159,
+          "priceChangePercent4h": 4.45590987678878,
+          "priceChangePercent12h": 5.90216864972723,
+          "priceChangePercent24h": -2.6118801164649,
+          "priceUsd": 5.34448254017e-6,
+          "volume24h": 143285,
+          "liquidityUsd": 120889.25481158,
+          "buys24h": 842,
+          "sells24h": 907,
+          "buyers24h": 236,
+          "sellers24h": 264,
+          "holders": 83060,
+          "marketDataUpdatedAt": "2026-12-15T09:06:28.455Z"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,717 @@
+{
+  "data": [
+    {
+      "id": 1562582,
+      "created_at": "2026-12-15T07:03:00.000Z",
+      "last_indexed": "2026-12-15T07:09:08.721Z",
+      "admin": "0x5401595bCa8129316daD83AB144E81c59541239b",
+      "tx_hash": "0xdcb1d81010503acb7256d147402c5327986d07fb046fdc94da13a9da387d4087",
+      "contract_address": "0xA11e8702FFA9067B2655eBAA695593Ee9ff0cccc",
+      "name": "Happy Christmas",
+      "symbol": "BLUE",
+      "description": "Happy Christmas \ud83c\udf84 ",
+      "socialLinks": [
+        {
+          "name": "website",
+          "link": "https://farcaster.xyz/satoushi/0x0774394a"
+        }
+      ],
+      "supply": "1000000000000000000000000000",
+      "img_url": "https://clankerworld.mypinata.cloud/ipfs/bafkreib3deh2tbw44khkxizojdqzz33sjgvdwue4fcgbblbc7tpnflaghm",
+      "pool_address": "0x01f91427cfb6698a291ff667a3be9413e292c72c862f6a0379798b8a3387dcba",
+      "type": "clanker_tax",
+      "pair": "USDC",
+      "chain_id": 8453,
+      "metadata": {
+        "auditUrls": [],
+        "description": "Happy Christmas \ud83c\udf84 ",
+        "socialMediaUrls": [
+          {
+            "url": "https://farcaster.xyz/satoushi/0x0774394a",
+            "platform": "website"
+          }
+        ]
+      },
+      "social_context": {
+        "interface": "clanker.world",
+        "platform": "farcaster",
+        "id": "421661"
+      },
+      "requestor_fid": 421661,
+      "deployed_at": "2026-12-15T07:03:00.000Z",
+      "msg_sender": "0x5401595bCa8129316daD83AB144E81c59541239b",
+      "factory_address": "0x572e88D3cD7f23E4241EB6ceDD96667271bF09A0",
+      "warnings": [],
+      "pool_config": {
+        "pairedToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "tickIfToken0IsNewToken": -400600
+      },
+      "starting_market_cap": 4008.970761321224,
+      "pair_group": "standard",
+      "pair_asset": {
+        "symbol": "USDC",
+        "icon": "/icons/tax-quotes/crypto/usdc.png"
+      },
+      "tags": {
+        "champagne": false,
+        "verified": true,
+        "knownInterfaceDeployer": false
+      },
+      "priceUsd": 4.00818295846e-6,
+      "extensions": {
+        "tax": {
+          "fees": {
+            "type": "tax",
+            "buyTaxRate": 3000000,
+            "recipients": [
+              {
+                "bps": 10000,
+                "admin": "0x5401595bCa8129316daD83AB144E81c59541239b",
+                "isCreator": true,
+                "recipient": "0x5401595bCa8129316daD83AB144E81c59541239b",
+                "slotIndex": 0
+              }
+            ],
+            "sellTaxRate": 4000000
+          },
+          "hook": "0x5E320eA6278107968C119942E57d876c5F922AcC",
+          "type": "clanker-tax-specific-v0",
+          "split": {
+            "burnAllocationShare": 0,
+            "creatorAllocationShare": 100000000,
+            "dividendAllocationShare": 0,
+            "integratorAllocationShare": 0
+          },
+          "caller": "0x5401595bCa8129316daD83AB144E81c59541239b",
+          "feeEscrow": "0x5dd237d1f716C65426CCd2FAe82B95109825FA61",
+          "tickSpacing": 200,
+          "configVersion": "33",
+          "extraMetadata": [
+            {
+              "key": "image",
+              "value": "https://clankerworld.mypinata.cloud/ipfs/bafkreib3deh2tbw44khkxizojdqzz33sjgvdwue4fcgbblbc7tpnflaghm"
+            }
+          ],
+          "seedPositions": [
+            {
+              "tickLower": -400600,
+              "tickUpper": 887200,
+              "positionBps": 10000
+            }
+          ],
+          "admittedPolicy": {
+            "taxFeeBounds": {
+              "maximumBuyTaxRate": 10000000,
+              "minimumBuyTaxRate": 1000000,
+              "maximumSellTaxRate": 10000000,
+              "minimumSellTaxRate": 1000000
+            },
+            "antiSnipeConfiguration": {
+              "windowSeconds": 20,
+              "startTotalFeeRate": 99000000
+            },
+            "protocolFeeConfiguration": {
+              "protocolTaxShare": 10000000,
+              "protocolFeeRecipient": "0x7a2E54E3aa9C4D02F6C9B950DcD33054D2043829",
+              "maximumProtocolFeeRate": 1000000,
+              "minimumProtocolFeeRate": 500000
+            },
+            "minimumDividendHoldingRequirement": "10000000000000000000000"
+          },
+          "launchFunction": "createLaunch",
+          "originalCreator": "0x5401595bCa8129316daD83AB144E81c59541239b",
+          "antiSnipeEnabled": true,
+          "dividendContract": null,
+          "dividendsEnabled": false,
+          "metadataEditable": true,
+          "tokenContractURI": "",
+          "creatorFeeRecipient": "0x5401595bCa8129316daD83AB144E81c59541239b",
+          "integratorFeeRecipient": "0x0000000000000000000000000000000000000000",
+          "minimumDividendHolding": "0"
+        }
+      },
+      "related": {
+        "market": {
+          "marketCap": 4008.18295846,
+          "priceChangePercent1h": 0,
+          "priceChangePercent4h": 0,
+          "priceChangePercent12h": 0,
+          "priceChangePercent24h": 0,
+          "priceUsd": 4.00818295846e-6,
+          "volume24h": 0,
+          "liquidityUsd": 4008.18295846,
+          "buys24h": 0,
+          "sells24h": 0,
+          "buyers24h": 0,
+          "sellers24h": 0,
+          "marketDataUpdatedAt": "2026-12-15T09:02:27.002Z"
+        }
+      }
+    },
+    {
+      "id": 1542615,
+      "created_at": "2026-11-16T20:02:00.000Z",
+      "last_indexed": "2026-12-14T23:02:10.649Z",
+      "admin": "0x37A08BC35A699DcAE713a58F043796a22C17314b",
+      "tx_hash": "0x484608e335d9914375f03c9110b9e58aa460e594bd6e97d4cf93ddbac0fd44ce",
+      "contract_address": "0xa4CCdeaeB02e574aaF89EB39bCa73169327dcCcc",
+      "name": "TEMU",
+      "symbol": "TE",
+      "description": "Just like main runner, but TE/MU version on Base.\n\nPaired with MUc, Micron oncha",
+      "socialLinks": [
+        {
+          "name": "telegram",
+          "link": "https://t.me/temucoin"
+        }
+      ],
+      "supply": "1000000000000000000000000000",
+      "img_url": "https://clankerworld.mypinata.cloud/ipfs/bafkreihivccojpmao5byi5kkjushqkwz3dwvfab2mjien4ydt74fbhkfty",
+      "pool_address": "0x3c01d63bec8ea9611e449ccbbb4f5bad6e1f2abaac23dc2d1eb33700c236ce8e",
+      "type": "clanker_tax",
+      "pair": "MUc",
+      "chain_id": 8453,
+      "metadata": {
+        "description": "Just like main runner, but TE/MU version on Base.\n\nPaired with MUc, Micron oncha",
+        "socialMediaUrls": [
+          {
+            "url": "https://t.me/temucoin",
+            "platform": "telegram"
+          }
+        ]
+      },
+      "deployed_at": "2026-11-16T20:02:00.000Z",
+      "msg_sender": "0xe7e82e9C30B6d0C11c34BE84BE99132F373F0653",
+      "factory_address": "0x572e88D3cD7f23E4241EB6ceDD96667271bF09A0",
+      "warnings": [],
+      "pool_config": {
+        "pairedToken": "0xb200000000000000000000Fd2f87532B90095211",
+        "tickIfToken0IsNewToken": -420600
+      },
+      "starting_market_cap": 5.535703325147199,
+      "pair_group": "stock",
+      "pair_asset": {
+        "symbol": "MUc",
+        "icon": "/icons/tax-quotes/stocks/mu.png"
+      },
+      "stock_pair": {
+        "symbol": "MUc",
+        "icon": "/icons/tax-quotes/stocks/mu.png"
+      },
+      "tags": {
+        "champagne": false,
+        "verified": true,
+        "knownInterfaceDeployer": false
+      },
+      "priceUsd": 7.56876981454e-5,
+      "extensions": {
+        "tax": {
+          "fees": {
+            "type": "tax",
+            "buyTaxRate": 2000000,
+            "recipients": [
+              {
+                "bps": 10000,
+                "admin": "0x37A08BC35A699DcAE713a58F043796a22C17314b",
+                "isCreator": true,
+                "recipient": "0x37A08BC35A699DcAE713a58F043796a22C17314b",
+                "slotIndex": 0
+              }
+            ],
+            "sellTaxRate": 2000000
+          },
+          "hook": "0x5E320eA6278107968C119942E57d876c5F922AcC",
+          "type": "clanker-tax-specific-v0",
+          "split": {
+            "burnAllocationShare": 0,
+            "creatorAllocationShare": 100000000,
+            "dividendAllocationShare": 0,
+            "integratorAllocationShare": 0
+          },
+          "caller": "0xe7e82e9C30B6d0C11c34BE84BE99132F373F0653",
+          "feeEscrow": "0x5dd237d1f716C65426CCd2FAe82B95109825FA61",
+          "launchBuy": {
+            "amountIn": "711090383189027222026897285",
+            "amountOut": "803357423171300832027997707",
+            "recipient": "0xe7e82e9C30B6d0C11c34BE84BE99132F373F0653",
+            "fundingToken": "0x3C573bdd88008c94F025e5023212f28e5F39744c",
+            "launchBuyAdapter": "0x5C65823dC5eaf0C37205F73213fC2f73D359DA4d"
+          },
+          "tickSpacing": 200,
+          "configVersion": "24",
+          "extraMetadata": [],
+          "seedPositions": [
+            {
+              "tickLower": -420400,
+              "tickUpper": 887200,
+              "positionBps": 10000
+            }
+          ],
+          "admittedPolicy": {
+            "taxFeeBounds": {
+              "maximumBuyTaxRate": 10000000,
+              "minimumBuyTaxRate": 1000000,
+              "maximumSellTaxRate": 10000000,
+              "minimumSellTaxRate": 1000000
+            },
+            "antiSnipeConfiguration": {
+              "windowSeconds": 20,
+              "startTotalFeeRate": 99000000
+            },
+            "protocolFeeConfiguration": {
+              "protocolTaxShare": 10000000,
+              "protocolFeeRecipient": "0x7a2E54E3aa9C4D02F6C9B950DcD33054D2043829",
+              "maximumProtocolFeeRate": 1000000,
+              "minimumProtocolFeeRate": 500000
+            },
+            "minimumDividendHoldingRequirement": "10000000000000000000000"
+          },
+          "launchFunction": "createLaunchAndBuy",
+          "originalCreator": "0x37A08BC35A699DcAE713a58F043796a22C17314b",
+          "antiSnipeEnabled": true,
+          "dividendContract": null,
+          "dividendsEnabled": false,
+          "metadataEditable": true,
+          "tokenContractURI": "",
+          "creatorFeeRecipient": "0x37A08BC35A699DcAE713a58F043796a22C17314b",
+          "integratorFeeRecipient": "0x0000000000000000000000000000000000000000",
+          "minimumDividendHolding": "0"
+        }
+      },
+      "related": {
+        "market": {
+          "marketCap": 75687.6981454,
+          "priceChangePercent1h": 1.68397748354495,
+          "priceChangePercent4h": 1.68397748354495,
+          "priceChangePercent12h": 0.658069043231052,
+          "priceChangePercent24h": -6.42524662215902,
+          "priceUsd": 7.56876981454e-5,
+          "volume24h": 1229,
+          "liquidityUsd": 31413.8017962454,
+          "buys24h": 5,
+          "sells24h": 8,
+          "buyers24h": 4,
+          "sellers24h": 6,
+          "holders": 165,
+          "marketDataUpdatedAt": "2026-12-15T09:06:28.454Z"
+        }
+      }
+    },
+    {
+      "id": 1562565,
+      "created_at": "2026-12-15T02:37:54.000Z",
+      "last_indexed": "2026-12-15T06:02:49.097Z",
+      "admin": "0xC783Cb16a6dB74F395533119fc3419F8E71a5842",
+      "tx_hash": "0x0d70917829220351e06ccb53f44b5dc2950ed291efb0c58fd9816338b195045e",
+      "contract_address": "0x5CA483d5142fBd287C0509dD57f9E835902AE63A",
+      "name": "NBR",
+      "symbol": "NBR",
+      "description": "National Bitcoin Reserve",
+      "supply": "100000000000000000000000000000",
+      "img_url": "https://clankerworld.mypinata.cloud/ipfs/bafybeido2tonzjhdp2ntqqrqzmyeo75akxwxwqf7f6zx22iqkb6dmu2454",
+      "pool_address": "0x4c46dd02493308661f6f109096722abcae0d8bc18f65bb4d2235212d71438241",
+      "type": "clanker_v4",
+      "pair": "WETH",
+      "chain_id": 8453,
+      "metadata": {
+        "description": "National Bitcoin Reserve"
+      },
+      "deployed_at": "2026-12-15T02:37:54.000Z",
+      "msg_sender": "0xC783Cb16a6dB74F395533119fc3419F8E71a5842",
+      "factory_address": "0xE85A59c628F7d27878ACeB4bf3b35733630083a9",
+      "locker_address": "0xffA37784D619F228D8B379d287a4D7282e500762",
+      "position_id": "0",
+      "warnings": ["UNUSUAL_POSITIONS"],
+      "pool_config": {
+        "pairedToken": "0x4200000000000000000000000000000000000006",
+        "tickIfToken0IsNewToken": -415000
+      },
+      "starting_market_cap": 9.499048432298927e-8,
+      "pair_group": "standard",
+      "pair_asset": {
+        "symbol": "WETH",
+        "icon": "/icons/tax-quotes/crypto/eth.png"
+      },
+      "tags": {
+        "champagne": false,
+        "verified": true,
+        "knownInterfaceDeployer": false
+      },
+      "extensions": {
+        "devBuy": {
+          "amount": "14999999999999999999967421838",
+          "amountEth": "10000000000000",
+          "recipient": "0xC783Cb16a6dB74F395533119fc3419F8E71a5842"
+        },
+        "fees": {
+          "type": "static",
+          "clankerFee": 100,
+          "pairedFee": 100,
+          "hook_address": "0xDd5EeaFf7BD481AD55Db083062b13a3cdf0A68CC",
+          "recipients": [
+            {
+              "bps": 10000,
+              "admin": "0xC783Cb16a6dB74F395533119fc3419F8E71a5842",
+              "recipient": "0xC783Cb16a6dB74F395533119fc3419F8E71a5842"
+            }
+          ]
+        },
+        "vault": {
+          "amount": "85000000000000000000000000000",
+          "lockup": {
+            "startedAt": 1797302274,
+            "lockDuration": 604800,
+            "vestDuration": 0
+          }
+        },
+        "sniperTax": {
+          "startingFee": 120,
+          "endingFee": 120,
+          "secondsToDecay": "1"
+        },
+        "poolExtension": {
+          "poolId": "0x4c46dd02493308661f6f109096722abcae0d8bc18f65bb4d2235212d71438241",
+          "extension": "0x0000000000000000000000000000000000000000"
+        },
+        "positions": [
+          {
+            "tickLower": -415000,
+            "tickUpper": -414000,
+            "positionBps": 10000
+          }
+        ]
+      },
+      "related": {
+        "market": {
+          "marketCap": 0.00013019796238013137,
+          "priceUsd": 1.301979623801314e-15,
+          "priceChangePercent1h": 0,
+          "priceChangePercent4h": 0,
+          "priceChangePercent12h": 0,
+          "priceChangePercent24h": 0,
+          "volume24h": 0,
+          "liquidityUsd": 4.241610310489826e-26,
+          "isLaunchMarket": true
+        }
+      }
+    },
+    {
+      "id": 614030,
+      "created_at": "2025-12-10T23:12:45.000Z",
+      "last_indexed": "2026-12-14T22:56:33.591Z",
+      "admin": "0xb00B70BE63Bec565A42061891bD57224bCBb46Ff",
+      "tx_hash": "0xf4adfc301a057832b0875626a28ca58afb9fa6446a4281c2b82d7d880904da09",
+      "contract_address": "0x680BC6ed5c7222E2f29bdBc87f8E8f3400D8Ce04",
+      "name": "WYDE: End Hunger",
+      "symbol": "EAT",
+      "socialLinks": [
+        {
+          "name": "farcaster",
+          "link": "https://farcaster.xyz/wydeorg"
+        }
+      ],
+      "supply": "100000000000000000000000000000",
+      "img_url": "https://clankerworld.mypinata.cloud/ipfs/bafybeiesugngaby27grhkoo3ed3l2tarn5gctgtadxoxse3wmntl5cx5wq",
+      "pool_address": "0x6f42a3aacf3fd5e8bc50c8970f661bd392f35fe7eba9e28dd4e00f21c99c4078",
+      "type": "clanker_v4",
+      "pair": "WETH",
+      "chain_id": 8453,
+      "metadata": {
+        "socialMediaUrls": [
+          {
+            "url": "https://farcaster.xyz/wydeorg",
+            "platform": "farcaster"
+          }
+        ]
+      },
+      "deployed_at": "2025-12-10T23:12:45.000Z",
+      "msg_sender": "0x32aF2f38e01C899F422cbfBC832097C7da6c431B",
+      "factory_address": "0xE85A59c628F7d27878ACeB4bf3b35733630083a9",
+      "locker_address": "0x63D2DfEA64b3433F4071A98665bcD7Ca14d93496",
+      "position_id": "0",
+      "warnings": [],
+      "pool_config": {
+        "pairedToken": "0x4200000000000000000000000000000000000006",
+        "tickIfToken0IsNewToken": -223400
+      },
+      "starting_market_cap": 19.87679455372982,
+      "pair_group": "standard",
+      "pair_asset": {
+        "symbol": "WETH",
+        "icon": "/icons/tax-quotes/crypto/eth.png"
+      },
+      "tags": {
+        "champagne": false,
+        "verified": true,
+        "knownInterfaceDeployer": false
+      },
+      "priceUsd": 7.93271580426e-5,
+      "extensions": {
+        "fees": {
+          "type": "dynamic",
+          "baseFee": 10000,
+          "maxFee": 50000,
+          "hook_address": "0x34a45c6B61876d739400Bd71228CbcbD4F53E8cC",
+          "recipients": [
+            {
+              "bps": 2500,
+              "admin": "0xb00B70BE63Bec565A42061891bD57224bCBb46Ff",
+              "recipient": "0x60d44a87C2c37Ad9Dc54391Ebf7866D6Af639a0b"
+            }
+          ]
+        },
+        "vault": {
+          "amount": "90000000000000000000000000000",
+          "lockup": {
+            "startedAt": 1765408365,
+            "lockDuration": 604800,
+            "vestDuration": 0
+          }
+        },
+        "sniperTax": {
+          "startingFee": 960000,
+          "endingFee": 60000,
+          "secondsToDecay": "120"
+        },
+        "poolExtension": {
+          "poolId": "0x6f42a3aacf3fd5e8bc50c8970f661bd392f35fe7eba9e28dd4e00f21c99c4078",
+          "extension": "0x0000000000000000000000000000000000000000"
+        },
+        "positions": [
+          {
+            "tickLower": -223400,
+            "tickUpper": -207000,
+            "positionBps": 1000
+          }
+        ]
+      },
+      "related": {
+        "market": {
+          "marketCap": 7932715.80426,
+          "priceChangePercent1h": 0.282509646342769,
+          "priceChangePercent4h": -0.499344683998458,
+          "priceChangePercent12h": -3.51349090943437,
+          "priceChangePercent24h": -6.97918438710497,
+          "priceUsd": 7.93271580426e-5,
+          "volume24h": 1943,
+          "liquidityUsd": 377312.50510637,
+          "buys24h": 75,
+          "sells24h": 714,
+          "buyers24h": 9,
+          "sellers24h": 13,
+          "holders": 2316,
+          "marketDataUpdatedAt": "2026-12-15T09:06:28.455Z"
+        }
+      }
+    },
+    {
+      "id": 284053,
+      "created_at": "2025-05-21T17:47:59.000Z",
+      "last_indexed": "2026-12-14T22:47:52.511Z",
+      "admin": "0xa32AD653Ddb29AaFAf67cA906F7bCEe145444746",
+      "tx_hash": "0x009332549dbca862ea6d309bafcfa689f021a29001fccc6e9a93692944f3a07e",
+      "contract_address": "0x9Cb41FD9dC6891BAe8187029461bfAADF6CC0C69",
+      "name": "noice",
+      "symbol": "noice",
+      "description": "Clanker Token",
+      "socialLinks": [],
+      "supply": "100000000000000000000000000000",
+      "img_url": "https://clankerworld.mypinata.cloud/ipfs/bafkreia2itgc2ytbiskt7yeujod2t3nok6vszfovqmqoqt3mntmzjjz2ry",
+      "pool_address": "0xeFF7f8Fe083d7a446717B992bf84391253e54789",
+      "type": "clanker_v3_1",
+      "pair": "WETH",
+      "chain_id": 8453,
+      "metadata": {
+        "auditUrls": [],
+        "description": "Clanker Token",
+        "socialMediaUrls": []
+      },
+      "deployed_at": "2025-05-21T17:47:59.000Z",
+      "msg_sender": "0xa32AD653Ddb29AaFAf67cA906F7bCEe145444746",
+      "factory_address": "0x2A787b2362021cC3eEa3C24C4748a6cD5B687382",
+      "locker_address": "0x33e2Eda238edcF470309b8c6D228986A1204c8f9",
+      "position_id": "3073441",
+      "warnings": [],
+      "pool_config": {
+        "pairedToken": "0x4200000000000000000000000000000000000006",
+        "tickIfToken0IsNewToken": -230400
+      },
+      "starting_market_cap": 9.870869513221747,
+      "pair_group": "standard",
+      "pair_asset": {
+        "symbol": "WETH",
+        "icon": "/icons/tax-quotes/crypto/eth.png"
+      },
+      "tags": {
+        "champagne": false,
+        "verified": true,
+        "knownInterfaceDeployer": false
+      },
+      "priceUsd": 5.34448254017e-6,
+      "extensions": {
+        "devBuy": {
+          "amount": "",
+          "amountEth": "1000000000000000000",
+          "recipient": "0xa32AD653Ddb29AaFAf67cA906F7bCEe145444746"
+        },
+        "vault": {
+          "amount": "30000000000000000000000000000",
+          "lockup": {
+            "startedAt": 1747849679,
+            "lockDuration": 2592000,
+            "vestDuration": 0
+          }
+        }
+      },
+      "related": {
+        "market": {
+          "marketCap": 534448.254017,
+          "priceChangePercent1h": -4.13028751954159,
+          "priceChangePercent4h": 4.45590987678878,
+          "priceChangePercent12h": 5.90216864972723,
+          "priceChangePercent24h": -2.6118801164649,
+          "priceUsd": 5.34448254017e-6,
+          "volume24h": 143285,
+          "liquidityUsd": 120889.25481158,
+          "buys24h": 842,
+          "sells24h": 907,
+          "buyers24h": 236,
+          "sellers24h": 264,
+          "holders": 83060,
+          "marketDataUpdatedAt": "2026-12-15T09:06:28.455Z"
+        }
+      }
+    },
+    {
+      "id": 32988,
+      "created_at": "2025-02-19T07:52:29.000Z",
+      "last_indexed": "2026-12-14T23:06:33.069Z",
+      "admin": "0xD0d330b761976779508075Ee31c4aD93C2C86A02",
+      "tx_hash": "0xa61a6099648f7570a60344630ea6fd8ca4e713979c6f175d3d672d98b33ea7c5",
+      "contract_address": "0x17d70172C7C4205bd39ce80F7f0ee660B7Dc5A23",
+      "name": "Dimes",
+      "symbol": "DIME",
+      "supply": "100000000000000000000000000000",
+      "img_url": "https://imagedelivery.net/BXluQx4ige9GuW0Ia56BHw/1aa7e8c5-902a-41ae-42f0-276e51b0a300/original",
+      "pool_address": "0xa4AE8a38a6414F3bF14b1Ecfc9893035d1dD379F",
+      "cast_hash": "0xab87c8fc61178faa1a10a26e78846f8c6c61a9ad",
+      "type": "clanker_v3",
+      "pair": "WETH",
+      "chain_id": 8453,
+      "metadata": {},
+      "social_context": {
+        "interface": "",
+        "platform": "farcaster",
+        "messageId": "0xab87c8fc61178faa1a10a26e78846f8c6c61a9ad",
+        "id": "695754"
+      },
+      "requestor_fid": 695754,
+      "deployed_at": "2025-02-19T07:52:29.000Z",
+      "msg_sender": "0x002f07b0d63e8ac14f8ef6b73ccd8caf1fef074c",
+      "factory_address": "0x375C15db32D28cEcdcAB5C03Ab889bf15cbD2c5E",
+      "locker_address": "0x5eC4f99F342038c67a312a166Ff56e6D70383D86",
+      "position_id": "2109792",
+      "warnings": [],
+      "pool_config": {
+        "pairedToken": "0x4200000000000000000000000000000000000006",
+        "tickIfToken0IsNewToken": 0
+      },
+      "pair_group": "standard",
+      "pair_asset": {
+        "symbol": "WETH",
+        "icon": "/icons/tax-quotes/crypto/eth.png"
+      },
+      "tags": {
+        "champagne": false,
+        "verified": false,
+        "knownInterfaceDeployer": false
+      },
+      "priceUsd": 5.22185205892e-6,
+      "related": {
+        "market": {
+          "marketCap": 522185.205892,
+          "priceChangePercent1h": 1.34175445110123,
+          "priceChangePercent4h": 0.166575372580615,
+          "priceChangePercent12h": -6.77901730205091,
+          "priceChangePercent24h": -6.77901730205091,
+          "priceUsd": 5.22185205892e-6,
+          "volume24h": 599,
+          "liquidityUsd": 154690.125388,
+          "buys24h": 13,
+          "sells24h": 5,
+          "buyers24h": 10,
+          "sellers24h": 5,
+          "holders": 133585,
+          "marketDataUpdatedAt": "2026-12-15T09:06:28.455Z"
+        }
+      }
+    },
+    {
+      "id": 9896,
+      "created_at": "2024-11-08T22:10:51.000Z",
+      "last_indexed": "2026-12-14T23:06:35.305Z",
+      "admin": "0xC204af95b0307162118f7Bc36a91c9717490AB69",
+      "tx_hash": "0x10f954ba2903c049c1028e2501523878bf90c94c4b7f2dd9918e5c13fe1d3157",
+      "contract_address": "0x0fD7a301B51d0A83FCAf6718628174D527B373b6",
+      "name": "luminous",
+      "symbol": "LUM",
+      "supply": "1000000000000000000000000",
+      "img_url": "https://clankerworld.mypinata.cloud/ipfs/bafybeidp32j74wjxwamms76zzoemuefflkh44jggqax73xd3bn37kl4lme",
+      "pool_address": "0x717358A47AC99f3Cd233e723be331756b3951164",
+      "cast_hash": "0x9b64c883cbd5acda624444ac0ea25a8d663a7c1c",
+      "type": "proxy",
+      "pair": "WETH",
+      "chain_id": 8453,
+      "metadata": {},
+      "social_context": {
+        "interface": "",
+        "platform": "farcaster",
+        "messageId": "0x9b64c883cbd5acda624444ac0ea25a8d663a7c1c",
+        "id": "862185"
+      },
+      "requestor_fid": 862185,
+      "deployed_at": "2024-11-08T22:10:51.000Z",
+      "msg_sender": "0xc204af95b0307162118f7bc36a91c9717490ab69",
+      "factory_address": "0x250c9FB2b411B48273f69879007803790A6AeA47",
+      "locker_address": "0x3039bFD811194d462638c8D0a563e81fe0C8Ccf2",
+      "position_id": "1119627",
+      "warnings": [],
+      "pool_config": {
+        "pairedToken": "0x4200000000000000000000000000000000000006",
+        "tickIfToken0IsNewToken": 0
+      },
+      "pair_group": "standard",
+      "pair_asset": {
+        "symbol": "WETH",
+        "icon": "/icons/tax-quotes/crypto/eth.png"
+      },
+      "legacy_id": 146,
+      "tags": {
+        "champagne": false,
+        "verified": false,
+        "knownInterfaceDeployer": false
+      },
+      "priceUsd": 0.133330133641,
+      "related": {
+        "market": {
+          "marketCap": 133330.133641,
+          "priceChangePercent1h": 0,
+          "priceChangePercent4h": -1.83918751652471,
+          "priceChangePercent12h": -4.58226039565794,
+          "priceChangePercent24h": -4.75892104645664,
+          "priceUsd": 0.133330133641,
+          "volume24h": 486,
+          "liquidityUsd": 28989.4855813786,
+          "buys24h": 5,
+          "sells24h": 8,
+          "buyers24h": 4,
+          "sellers24h": 8,
+          "holders": 152959,
+          "marketDataUpdatedAt": "2026-12-15T09:06:28.455Z"
+        }
+      }
+    }
+  ],
+  "total": 721063,
+  "cursor": "opaque-cursor-placeholder",
+  "tokensDeployed": 721063
+}

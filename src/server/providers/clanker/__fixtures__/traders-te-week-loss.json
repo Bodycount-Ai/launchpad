@@ -1,0 +1,151 @@
+{
+  "available": true,
+  "period": "week",
+  "sort": "loss",
+  "traders": [
+    {
+      "address": "0xde8abcd0f835d0c432edf3c881b9686b274f3386",
+      "boughtUsd": 0,
+      "soldUsd": 1216.52,
+      "volumeUsd": 1216.52,
+      "realizedProfitUsd": -688.21824026,
+      "realizedProfitPercent": -36.131959048452856,
+      "buys": 0,
+      "sells": 2,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0xa7d885fc89cf3e71a01723ecf4f1f61a1039737b",
+      "boughtUsd": 0,
+      "soldUsd": 94.358,
+      "volumeUsd": 94.358,
+      "realizedProfitUsd": -117.03750029,
+      "realizedProfitPercent": -55.36414214948078,
+      "buys": 0,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0xc4aedb24421db6df5e887f1f7da58a6a4bef1748",
+      "boughtUsd": 0,
+      "soldUsd": 20.299,
+      "volumeUsd": 20.299,
+      "realizedProfitUsd": -36.49954062,
+      "realizedProfitPercent": -64.26176335578222,
+      "buys": 0,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x6ea11f82a4ca50569b4d1da387a0d1a17dbecdbc",
+      "boughtUsd": 119.46,
+      "soldUsd": 108.04,
+      "volumeUsd": 227.5,
+      "realizedProfitUsd": -11.42470333,
+      "realizedProfitPercent": -9.56338791514049,
+      "buys": 1,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x56e75a6c5993164701f2eec2cfcdb3d0d3dcad7b",
+      "boughtUsd": 149.38,
+      "soldUsd": 139.16,
+      "volumeUsd": 288.54,
+      "realizedProfitUsd": -10.21438846,
+      "realizedProfitPercent": -6.837906990202091,
+      "buys": 1,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x92876b6fca27708d18f58402c5593c5236f4428d",
+      "boughtUsd": 0,
+      "soldUsd": 9.728,
+      "volumeUsd": 9.728,
+      "realizedProfitUsd": -7.62329221,
+      "realizedProfitPercent": -43.93560615362504,
+      "buys": 0,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x5b6eca92dc0220adc363c2be24567f8f8f4cbf07",
+      "boughtUsd": 85.36,
+      "soldUsd": 80.264,
+      "volumeUsd": 165.624,
+      "realizedProfitUsd": -5.09586775,
+      "realizedProfitPercent": -5.969864048086823,
+      "buys": 1,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0xe9114a429b54f5b16569dc0bdfd08ee8f067f831",
+      "boughtUsd": 29.942,
+      "soldUsd": 26.63,
+      "volumeUsd": 56.572,
+      "realizedProfitUsd": -3.31236464,
+      "realizedProfitPercent": -11.062536957268293,
+      "buys": 1,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x4b144b9db61d2ba457066be711eb5a87f04f7e26",
+      "boughtUsd": 34.685,
+      "soldUsd": 32.03,
+      "volumeUsd": 66.715,
+      "realizedProfitUsd": -2.65506059,
+      "realizedProfitPercent": -7.65484957430882,
+      "buys": 1,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x29f42049c099572544e0eb09cbc8b6695e4a1c42",
+      "boughtUsd": 0,
+      "soldUsd": 2.213,
+      "volumeUsd": 2.213,
+      "realizedProfitUsd": -2.24609998,
+      "realizedProfitPercent": -50.37229064183904,
+      "buys": 0,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    },
+    {
+      "address": "0x4f42e795787f57c932b704418915a20d07248693",
+      "boughtUsd": 96.198,
+      "soldUsd": 107.9,
+      "volumeUsd": 204.098,
+      "realizedProfitUsd": -0.67967015,
+      "realizedProfitPercent": -0.6259559116515526,
+      "buys": 12,
+      "sells": 4,
+      "isBot": true,
+      "label": null
+    },
+    {
+      "address": "0xaccac2c6b5e63dc9de4658e54ba55ad88b59eee5",
+      "boughtUsd": 29.998,
+      "soldUsd": 29.551,
+      "volumeUsd": 59.549,
+      "realizedProfitUsd": -0.44723014,
+      "realizedProfitPercent": -1.4908761757747344,
+      "buys": 1,
+      "sells": 1,
+      "isBot": false,
+      "label": null
+    }
+  ]
+}

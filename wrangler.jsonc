@@ -1,0 +1,62 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bodycount",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+  },
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  // Cloudflare Workers AI for the launch page's AI writer and logo maker (src/server/launch/ai.ts).
+  // No key: it uses the account's free daily allowance (10,000 neurons) and stops until 00:00 UTC
+  // once that is used up; the free plan never bills for more.
+  "ai": { "binding": "AI" },
+  "vars": {
+    // Cloudflare puts the visitor's address in this header, and it can't be spoofed.
+    "TRUSTED_PROXY_HEADER": "cf-connecting-ip",
+    // Real Bodycount launches and fee claims on Base. Buys and sells
+    // stay locked in code. For a local run on recorded data, set it to "" in .dev.vars.
+    "BODYCOUNT_MAINNET_TRADING": "enabled",
+    // Solana launches. SOLANA_RPC_URL is a secret set on this Worker in the Cloudflare dashboard;
+    // until it is there the Solana pages say launches aren't open yet.
+    "BODYCOUNT_SOLANA": "enabled",
+    "SOLANA_FEE_WALLET": "44cTXNBEtCYySnMS1ZaeoXXR8JjvyomALxYvfQDHKD5s",
+    // One Meteora launch template per trading fee (1-5%): fee claimer is the fee wallet, flat
+    // fee, dynamic fee off.
+    "SOLANA_DBC_CONFIGS": "100:BRnfxm974jjgrQU8VvPiv8NH46cjv4tYsd4tH8xSkCAL,200:DEf4Px1LrNSWF7VCvAKevf3R6vPNu8GQTHg7seKphK5R,300:AbwbMG2Nuq5vetzCaY1Fp9tjEq4ZDs4wNh9QLCXwkufB,400:GP8duA5urXb2LjCVER4SPMc4BXhn4JdmuW1VHrkQ8UaW,500:3MVhdXVgez5WESxTExKriTEaDEWEuH8Pi3dEf5QhKBBv",
+  },
+  // Solana coins' logos and metadata files (src/server/solana/storage.ts). The live site serves
+  // them at /api/sol/file/... (shared with the test Worker), so on-chain links keep working.
+  "kv_namespaces": [{ "binding": "SOLANA_FILES", "id": "77ad9fe5d9f84b8dbedcba7c63b487a3" }],
+  "routes": [
+    { "pattern": "www.bodycountai.lol", "custom_domain": true },
+    { "pattern": "bodycountai.lol", "custom_domain": true },
+  ],
+  "env": {
+    // A separate test Worker with Solana launches on, at bodycount-solana-test.<account>.workers.dev.
+    // Deploy with `npx wrangler deploy --env solanatest`. SOLANA_RPC_URL is a secret set on that
+    // Worker in the Cloudflare dashboard. Base launches are off there.
+    "solanatest": {
+      "name": "bodycount-solana-test",
+      // Never the live site's addresses.
+      "routes": [],
+      "workers_dev": true,
+      "preview_urls": false,
+      "observability": { "enabled": true },
+      "ai": { "binding": "AI" },
+      "vars": {
+        "TRUSTED_PROXY_HEADER": "cf-connecting-ip",
+        "BODYCOUNT_MAINNET_TRADING": "",
+        "BODYCOUNT_SOLANA": "enabled",
+        "SOLANA_FEE_WALLET": "44cTXNBEtCYySnMS1ZaeoXXR8JjvyomALxYvfQDHKD5s",
+        // Launch templates, one per trading fee the launcher can pick: "100:<address>,200:...".
+        "SOLANA_DBC_CONFIGS": "100:BRnfxm974jjgrQU8VvPiv8NH46cjv4tYsd4tH8xSkCAL,200:DEf4Px1LrNSWF7VCvAKevf3R6vPNu8GQTHg7seKphK5R,300:AbwbMG2Nuq5vetzCaY1Fp9tjEq4ZDs4wNh9QLCXwkufB,400:GP8duA5urXb2LjCVER4SPMc4BXhn4JdmuW1VHrkQ8UaW,500:3MVhdXVgez5WESxTExKriTEaDEWEuH8Pi3dEf5QhKBBv",
+      },
+      "kv_namespaces": [{ "binding": "SOLANA_FILES", "id": "77ad9fe5d9f84b8dbedcba7c63b487a3" }],
+    },
+  },
+}

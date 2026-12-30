@@ -1,0 +1,86 @@
+{
+  "available": true,
+  "trades": [
+    {
+      "id": "0x24d794e94baf3eb3b8f4fff257c3c46c4a50e0be9005d5a3be09a9c2d23015c7:27",
+      "txHash": "0x24d794e94baf3eb3b8f4fff257c3c46c4a50e0be9005d5a3be09a9c2d23015c7",
+      "timestamp": 1797323347,
+      "maker": "0xa28faf40c960ddb73ff7ab6aa90fbd9b0ffedd43",
+      "side": "sell",
+      "amount": 876.8044368478244,
+      "priceUsd": 0.0000756876981464285,
+      "valueUsd": 0.06636330954958736
+    },
+    {
+      "id": "0x8f702653c7e200dd80aedf2b072dd99d9ebcd83b1acd4d1f1c03210dabdbff9f:78",
+      "txHash": "0x8f702653c7e200dd80aedf2b072dd99d9ebcd83b1acd4d1f1c03210dabdbff9f",
+      "timestamp": 1797323316,
+      "maker": "0xa28faf40c960ddb73ff7ab6aa90fbd9b0ffedd43",
+      "side": "buy",
+      "amount": 1753.6088736956488,
+      "priceUsd": 0.00007569821488782466,
+      "valueUsd": 0.1327450613502094
+    },
+    {
+      "id": "0x1ce1d52bf9b4200dfddc3dff7cd9362cd92e5b5fcbeddcc20339b96456d44a60:64",
+      "txHash": "0x1ce1d52bf9b4200dfddc3dff7cd9362cd92e5b5fcbeddcc20339b96456d44a60",
+      "timestamp": 1797308737,
+      "maker": "0xa8afed37bb577bf94a2a349f77a56f3b179d2da3",
+      "side": "buy",
+      "amount": 1660742.4081601074,
+      "priceUsd": 0.0000739123230355911,
+      "valueUsd": 122.74932935083534
+    },
+    {
+      "id": "0x2def22a684c01379000b679bfd61bd6b5d159167fe52822dd3f6b174babfd9fd:13",
+      "txHash": "0x2def22a684c01379000b679bfd61bd6b5d159167fe52822dd3f6b174babfd9fd",
+      "timestamp": 1797306694,
+      "maker": "0xa8afed37bb577bf94a2a349f77a56f3b179d2da3",
+      "side": "buy",
+      "amount": 1054.9292996062686,
+      "priceUsd": 0.0000736729168477846,
+      "valueUsd": 0.07771971857018427
+    },
+    {
+      "id": "0xcd721b8c07bb65aa2fbdc7fc876c52bb846d9d1e1e131ac5733ecc1a265236ff:14",
+      "txHash": "0xcd721b8c07bb65aa2fbdc7fc876c52bb846d9d1e1e131ac5733ecc1a265236ff",
+      "timestamp": 1797303213,
+      "maker": "0x4d1ca2988bdc2df31ae4d664ddb81712c2b7e7e9",
+      "side": "buy",
+      "amount": 1372845.0068744642,
+      "priceUsd": 0.00007327281380152519,
+      "valueUsd": 100.59221656706619
+    },
+    {
+      "id": "0x9eb2d06ad2828b7b615edd8d77f05d9fbc7982d58458a19ee48ee3a826daaa36:61",
+      "txHash": "0x9eb2d06ad2828b7b615edd8d77f05d9fbc7982d58458a19ee48ee3a826daaa36",
+      "timestamp": 1797284761,
+      "maker": "0x5b6eca92dc0220adc363c2be24567f8f8f4cbf07",
+      "side": "sell",
+      "amount": 1123861.013746988,
+      "priceUsd": 0.00007379404988039478,
+      "valueUsd": 82.93425570707629
+    },
+    {
+      "id": "0x5f54d5d64a94044033741f35f24055b9298c38dad6a6e381a529cdf1012573c1:9",
+      "txHash": "0x5f54d5d64a94044033741f35f24055b9298c38dad6a6e381a529cdf1012573c1",
+      "timestamp": 1797284752,
+      "maker": "0x5b6eca92dc0220adc363c2be24567f8f8f4cbf07",
+      "side": "buy",
+      "amount": 1123861.013746988,
+      "priceUsd": 0.0000738040171582988,
+      "valueUsd": 82.9454575421258
+    },
+    {
+      "id": "0x4fe2e8866265cc5c8677127f7e3b7fbe72b70277f50539da3b27191bc4028cb8:44",
+      "txHash": "0x4fe2e8866265cc5c8677127f7e3b7fbe72b70277f50539da3b27191bc4028cb8",
+      "timestamp": 1797272948,
+      "maker": "0x4d1ca2988bdc2df31ae4d664ddb81712c2b7e7e9",
+      "side": "sell",
+      "amount": 1393000,
+      "priceUsd": 0.00007563514688397723,
+      "valueUsd": 105.35975960938028
+    }
+  ],
+  "cursor": "eyJkeW5hbW9DdXJzb3IiOnsiaWQiOnsiUyI6IjB4M2MwMWQ2M2JlYzhlYTk2MTFlNDQ5Y2NiYmI0ZjViYWQ2ZTFmMmFiYWFjMjNkYzJkMWViMzM3MDBjMjM2Y2U4ZTo4NDUzIn0sInNvcnRLZXkiOnsiUyI6IjAwMDAwMDAwNjk4NDQ2NDUjMDAwMDAwMDUjMDAwMDAwMjAifX0sIndhcm1PZmZzZXQiOjAsInNvdXJjZSI6ImR5bmFtbyJ9"
+}
