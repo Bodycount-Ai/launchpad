@@ -4,6 +4,8 @@ All notable changes to Bodycount AI are written here, newest first.
 
 ## Tech updates
 
+- Update 04 (2026-12-30): A test proves the Solana body count counts only real wallets: the
+  launch curve's and the graduated pool's own vaults never count, and each wallet counts once.
 - Update 03 (2026-12-30): Verified commit from the dev account.
 - Update 02 (2026-12-30): Commits now come from the Bodycount AI dev account.
 - Update 01 (2026-12-30): The automatic checks pass on every commit. The browser test suite is
