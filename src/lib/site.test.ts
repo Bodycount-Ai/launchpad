@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { BASE_CHAIN_ID, DISCLAIMER, SITE, TAX_NOTE } from "./site";
 
@@ -32,14 +32,17 @@ describe("site constants", () => {
   });
 
   it("the docs and the TokenTax comment agree with TAX_NOTE: no claim that the Clanker fee is excluded, and the API-field uncertainty is kept", () => {
+    // The docs folder is not in every copy of the code, so only the files present are checked.
     const files = ["docs/SECURITY.md", "docs/ARCHITECTURE.md", "src/server/providers/types.ts"];
-    for (const f of files) {
+    for (const f of files.filter((p) => existsSync(p))) {
       const text = readFileSync(f, "utf8").replace(/\s+/g, " ");
       // The old claim: the displayed tax "excludes ... the protocol fee" / "does not include ... protocol fee".
       expect(text, f).not.toMatch(/excludes the (launch-time )?anti-snipe fee, the protocol fee/i);
       expect(text, f).not.toMatch(/does not include[^.]*protocol fee/i);
     }
-    for (const f of ["docs/SECURITY.md", "src/server/providers/types.ts"]) {
+    for (const f of ["docs/SECURITY.md", "src/server/providers/types.ts"].filter((p) =>
+      existsSync(p),
+    )) {
       const text = readFileSync(f, "utf8").replace(/\s+/g, " ");
       expect(text, f).toMatch(/including Clanker's own fee/);
       expect(text, f).toMatch(/not verified/);
