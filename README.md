@@ -59,3 +59,10 @@ plus a `SOLANA_RPC_URL` secret for Solana).
 Bots and scrapers are turned away before the app runs (`cloudflare/guard.mjs`). Every launch and
 claim transaction is built and checked on the server, and the wallet signs it; Bodycount never
 holds keys. See [SECURITY.md](SECURITY.md) to report a problem.
+
+## Base connection
+
+Base reads (the launch fee and fee claims) need two Base endpoints that agree. Free public
+endpoints often turn away Cloudflare's shared servers, so the Worker pairs the public one in
+`BASE_RPC_URLS` with a keyed endpoint of your own, saved as the secret `BASE_RPC_PRIVATE_URL`
+(for example a free Alchemy Base Mainnet app). The key never goes in the code.
