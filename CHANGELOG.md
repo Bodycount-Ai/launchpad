@@ -4,6 +4,8 @@ All notable changes to Bodycount AI are written here, newest first.
 
 ## Tech updates
 
+- Update 06 (2026-12-31): Build tools updated past new security warnings (the WebSocket and
+  minifier packages), so the dependency check passes again. No change to how the site works.
 - Update 05 (2026-12-31): Base launches and fee claims read Base again. Free public Base
   endpoints turn away Cloudflare's servers, so the site now pairs one public endpoint with its
   own keyed endpoint, kept as a dashboard secret and never in the code.
