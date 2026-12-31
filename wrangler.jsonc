@@ -18,6 +18,10 @@
   "vars": {
     // Cloudflare puts the visitor's address in this header, and it can't be spoofed.
     "TRUSTED_PROXY_HEADER": "cf-connecting-ip",
+    // Base reads (launch fee, fee claims). Public endpoints refuse Cloudflare's shared servers
+    // (mainnet.base.org and publicnode answer 429), so one free public endpoint plus the
+    // owner's own keyed endpoint, kept as the secret BASE_RPC_PRIVATE_URL.
+    "BASE_RPC_URLS": "https://base.drpc.org",
     // Real Bodycount launches and fee claims on Base. Buys and sells
     // stay locked in code. For a local run on recorded data, set it to "" in .dev.vars.
     "BODYCOUNT_MAINNET_TRADING": "enabled",
@@ -51,6 +55,7 @@
       "vars": {
         "TRUSTED_PROXY_HEADER": "cf-connecting-ip",
         "BODYCOUNT_MAINNET_TRADING": "",
+        "BASE_RPC_URLS": "https://base.drpc.org",
         "BODYCOUNT_SOLANA": "enabled",
         "SOLANA_FEE_WALLET": "44cTXNBEtCYySnMS1ZaeoXXR8JjvyomALxYvfQDHKD5s",
         // Launch templates, one per trading fee the launcher can pick: "100:<address>,200:...".

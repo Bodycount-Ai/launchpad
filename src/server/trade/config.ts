@@ -64,8 +64,19 @@ export function parseRpcUrls(value: string | undefined): RpcConfig {
   return hosts.size >= 2 ? { ok: true, urls } : { ok: false };
 }
 
+/**
+ * `BASE_RPC_URLS` plus, when set, `BASE_RPC_PRIVATE_URL`: one keyed endpoint (such as a free
+ * Alchemy app) kept as a dashboard secret, so its key never sits in the repo or the config.
+ */
+export function joinRpcSettings(urls: string | undefined, privateUrl: string | undefined) {
+  const priv = privateUrl?.trim();
+  if (!priv) return urls;
+  const base = urls === undefined || urls.trim() === "" ? [...DEFAULT_RPC_URLS].join(",") : urls;
+  return `${base},${priv}`;
+}
+
 export function readRpcConfig(): RpcConfig {
-  return parseRpcUrls(process.env.BASE_RPC_URLS);
+  return parseRpcUrls(joinRpcSettings(process.env.BASE_RPC_URLS, process.env.BASE_RPC_PRIVATE_URL));
 }
 
 // ---- quote policy (Phase 4.2) ------------------------------------------------------------------

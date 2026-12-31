@@ -11,6 +11,7 @@ import {
   SLIPPAGE_MIN_BPS,
   parseQuotePolicy,
   parseRpcLimits,
+  joinRpcSettings,
   parseRpcUrls,
 } from "./config";
 import { MAX_JOB_COST } from "./rpc-budget";
@@ -267,5 +268,21 @@ describe("parseRpcLimits", () => {
 
   it("accepts a burst of exactly the costliest job", () => {
     expect(parseRpcLimits({ TRADE_RPC_BURST: String(MAX_JOB_COST) }).ok).toBe(true);
+  });
+});
+
+describe("joinRpcSettings", () => {
+  it("adds the private endpoint after the public list, and leaves the list alone without one", () => {
+    expect(joinRpcSettings("https://a.example.com", "https://b.example.org/v2/key")).toBe(
+      "https://a.example.com,https://b.example.org/v2/key",
+    );
+    expect(joinRpcSettings("https://a.example.com", undefined)).toBe("https://a.example.com");
+    expect(joinRpcSettings("https://a.example.com", "  ")).toBe("https://a.example.com");
+    expect(
+      parseRpcUrls(joinRpcSettings("https://a.example.com", "https://b.example.org/v2/key")),
+    ).toEqual({
+      ok: true,
+      urls: ["https://a.example.com/", "https://b.example.org/v2/key"],
+    });
   });
 });

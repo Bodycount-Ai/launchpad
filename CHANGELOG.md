@@ -4,6 +4,9 @@ All notable changes to Bodycount AI are written here, newest first.
 
 ## Tech updates
 
+- Update 05 (2026-12-31): Base launches and fee claims read Base again. Free public Base
+  endpoints turn away Cloudflare's servers, so the site now pairs one public endpoint with its
+  own keyed endpoint, kept as a dashboard secret and never in the code.
 - Update 04 (2026-12-30): A test proves the Solana body count counts only real wallets: the
   launch curve's and the graduated pool's own vaults never count, and each wallet counts once.
 - Update 03 (2026-12-30): Verified commit from the dev account.
